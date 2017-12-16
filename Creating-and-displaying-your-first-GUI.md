@@ -1,5 +1,5 @@
-**Description:** This guide will show you how to setup the Spigot Paginated GUI API in your project.  
-**Time:** `less than 1 minute`  
+**Description:** This guide will show you how to create your first GUI using the Paginated GUI API.  
+**Time:** `2-3 minutes`  
 **Difficulty:** 2/5 (Easy)
 
 ***
