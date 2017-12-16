@@ -16,7 +16,7 @@ PaginatedGUI menu = new PaginatedGUI("My Paginated GUI");
 // ItemBuilder class to create custom ItemStacks very easily.
 
 GUIButton button = new GUIButton(
-    ItemBuilder.start(Material.BOOK).name("&eHello World")
+    ItemBuilder.start(Material.BOOK).name("&eView the rules")
         .lore(Arrays.asList("&eMy first button!")).build()
 );
 ```
@@ -25,7 +25,7 @@ GUIButton button = new GUIButton(
 // Yep - that's right. Lambda support!
 button.setListener(event -> {
     event.setCancelled(true);
-    event.getWhoClicked().sendMessage("Hello there!");
+    event.getWhoClicked().sendMessage("1. Don't cheat!");
 });
 ```
 * Finally, add the button to the GUI
