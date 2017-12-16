@@ -1,4 +1,4 @@
-**Description:** This guide will show you how to customize the pagination items.
+**Description:** This guide will show you how to customize the pagination items.  
 **Time:** `less than 1 minute`  
 **Difficulty:** 2/5 (Easy)
 
