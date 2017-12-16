@@ -6,3 +6,7 @@
 [Setup](https://github.com/masterdoctor/SpigotPaginatedGUI/wiki/Setup)
 
 [Creating and displaying your first GUI](https://github.com/masterdoctor/SpigotPaginatedGUI/wiki/Creating-and-displaying-your-first-GUI)
+
+# Extended Usage
+
+[Menu Button Location](https://github.com/masterdoctor/SpigotPaginatedGUI/wiki/Menu-Button-Location)
