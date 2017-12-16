@@ -22,12 +22,10 @@ GUIButton button = new GUIButton(
 ```
 * Now, set the button's listener.
 ```java
-button.setListener(new ButtonListener(){
-    @Override
-    public void onClick(InventoryClickEvent event){
-        event.setCancelled(true);
-        event.getWhoClicked().sendMessage("Hello there!");
-    }
+// Yep - that's right. Lambda support!
+button.setListener(event -> {
+    event.setCancelled(true);
+    event.getWhoClicked().sendMessage("Hello there!");
 });
 ```
 * Finally, add the button to the GUI
