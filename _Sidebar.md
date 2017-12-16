@@ -1,4 +1,4 @@
-# Getting Started
+# Quick-start Guide
 
 [Setup](https://github.com/masterdoctor/SpigotPaginatedGUI/wiki/Setup)
 
