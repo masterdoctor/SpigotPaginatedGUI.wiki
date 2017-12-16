@@ -10,3 +10,5 @@
 # Extended Usage
 
 [Menu Button Location](https://github.com/masterdoctor/SpigotPaginatedGUI/wiki/Menu-Button-Location)
+
+[Customizing the pagination items](https://github.com/masterdoctor/SpigotPaginatedGUI/wiki/Customizing-the-pagination-items)
