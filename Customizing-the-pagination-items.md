@@ -1,8 +1,22 @@
 **Description:** This guide will show you how to customize the pagination items.  
 **Time:** `less than 1 minute`  
-**Difficulty:** 2/5 (Easy)
+**Difficulty:** 1/5 (Very Easy)
 
 ***
 
-* Locate the `PaginatedGUI.java` file in your source code. Then go to lines 43-45 (they will be prepended with the comment "// Include pagination`")
-* As you will be able to see, they are just GUIButton objects with a hard-coded name and item. You can change them as you wish.
+* Open the `PaginatedGUI.java` class.
+* Locate the comments `/* BEGIN: CONFIGURATION */` and `/* END: CONFIGURATION */`.
+* The values between these comments are values free to customize.
+
+***
+
+Example:
+```java
+    private static final String CHAT_PREFIX = "&c&lGUI  &c";
+    private static final String NO_PREVIOUS_PAGES = "There are no previous pages.";
+    private static final String NO_ADDITIONAL_PAGES = "There are no additional pages.";
+
+    private static final String PREVIOUS_PAGE = "&c&lPrevious Page";
+    private static final String CURRENT_PAGE = "&c&lPage {currentPage} of {maxPages}";
+    private static final String NEXT_PAGE = "&c&lNext Page";
+```
