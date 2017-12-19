@@ -3,7 +3,7 @@ Welcome to the SpigotPaginatedGUI wiki!
 ***
 
 **Guides:**  
-Check the sidebar on the right for links to the list of guides.
+Head over to [Installation](https://github.com/masterdoctor/SpigotPaginatedGUI/wiki/Installation) to get started!
 
 ***
 
