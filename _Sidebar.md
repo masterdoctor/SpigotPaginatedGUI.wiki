@@ -3,6 +3,8 @@
 
 # Quick-start Guide
 
+[Installation](https://github.com/masterdoctor/SpigotPaginatedGUI/wiki/Installation)
+
 [Setup](https://github.com/masterdoctor/SpigotPaginatedGUI/wiki/Setup)
 
 [Creating and displaying your first GUI](https://github.com/masterdoctor/SpigotPaginatedGUI/wiki/Creating-and-displaying-your-first-GUI)
