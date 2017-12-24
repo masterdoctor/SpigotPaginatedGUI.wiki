@@ -8,7 +8,7 @@
 * Head over to [the releases section](https://github.com/masterdoctor/SpigotPaginatedGUI/releases).
 * Click 'Source code (zip)' under 'Assets'
 * Extract the downloaded zip.
-* Copy `SpigotPaginatedGUI-1.3/src/main/java/com` into your project's `src` folder.
+* Copy `SpigotPaginatedGUI-1.3.1/src/main/java/com` into your project's `src` folder.
 * Profit!
 
 ## Maven Projects
@@ -30,7 +30,7 @@
         <dependency>
             <groupId>com.clout-team.samjakob</groupId>
             <artifactId>SpigotPaginatedGUI</artifactId>
-            <version>1.3-SNAPSHOT</version>
+            <version>1.3.1-SNAPSHOT</version>
         </dependency>
     </dependencies>
 ```
