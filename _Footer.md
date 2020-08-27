@@ -1,1 +1,1 @@
-Be sure to check the sidebar on the right for more guides!
+ 
